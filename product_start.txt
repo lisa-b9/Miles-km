@@ -21,6 +21,35 @@ Results of Prompt 1. -> index1.html
 Recreate the code so that we can only enter numbers. And a "." can only be entered once.
 
 ------------------------------------
-Prompt3.
+Prompt 3.
 Results of Prompt 2. -> index2.html
 - We have solved the issue with non digit keys.
+- we can enter a "." and input digits.
+- recreate the code so whenever a user inputs a "." aat the start you put " 0 "
+automatically before it.
+--------------------------------
+Prompt 4.
+Results of Prompt 3. -> index3.html
+- We have solved the issue with the "." 
+- we can enter unlimited number of numbers. we should limit to seven digits after the "."
+- Recreate the whole code where we can only input upt to 7 digits after 
+"."
+
+------------------------------
+Prompt 5. 
+Results of Prompt 4. -> index4.html
+- We have solved the issue woth the 7 digits. Now you can only enter up to 7 digits 
+after the "." and then the 8th digit is blocked.
+- now lets add aproximate figures
+- if we enter 12 km we need to get an answer to the nearest mile so
+ rounding only to the nearest mile. If in the input there is a "." do not round in the 
+ rounding window. 
+----------------------------------------
+Prompt 6. 
+Results of Propmt 5. -> index5.html
+- the widnow where the rounded conversion is replaces the real value
+- recreate the code so that fo the rounding window theres a seperate field  
+-----------------------------------------------
+Propmt 7.
+Results of Prompt 6. -> index6.html
+- We have solved the issue.
