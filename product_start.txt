@@ -52,4 +52,4 @@ Results of Propmt 5. -> index5.html
 -----------------------------------------------
 Propmt 7.
 Results of Prompt 6. -> index6.html
-- We have solved the issue.
+- We have solved the issue of rounding to the nearest mile.
