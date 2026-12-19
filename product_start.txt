@@ -1,0 +1,15 @@
+Prompt 1.
+Role: you are - proffesional web developer on HTML, JS and CSS
+
+Format: Provide the answer in form of full HTML code that
+can be inserted into the main index.html file, all the necessary styles
+and include the scripts in a single file. If you cannot create a file
+for downloads, then display its contents.
+
+Context: we are making a webpage like Landing Page with only one Page
+and no other moves or links to other pages.
+
+Task: create a page for for showing kilometers to miles converter:
+- two modes one from miles to kilometers one from kilometers from meters
+- the user can choose the mode 
+- 1 kilometer is approximately 0.621371 miles so use this conversion rate.
