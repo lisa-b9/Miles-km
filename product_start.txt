@@ -13,3 +13,14 @@ Task: create a page for for showing kilometers to miles converter:
 - two modes one from miles to kilometers one from kilometers from meters
 - the user can choose the mode 
 - 1 kilometer is approximately 0.621371 miles so use this conversion rate.
+----------------------------------
+Prompt 2.
+Results of Prompt 1. -> index1.html
+
+- We can enter non digit keys. 
+Recreate the code so that we can only enter numbers. And a "." can only be entered once.
+
+------------------------------------
+Prompt3.
+Results of Prompt 2. -> index2.html
+- We have solved the issue with non digit keys.
